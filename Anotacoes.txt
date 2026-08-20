@@ -2,3 +2,5 @@ Primeira versão das minhas anotações.
 
 
 Inserindo uma segunda linha no código.
+Aqui estou inserindo informações diversas para exemplificar para a turma o que é versionamento de código.
+
